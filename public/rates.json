@@ -2,8 +2,8 @@
   "schema_version": 2,
   "base": "AED",
   "amount_base": 1000.0,
-  "started_at": "2026-12-15T07:59:30Z",
-  "completed_at": "2026-12-15T08:00:24Z",
+  "started_at": "2026-12-16T03:39:19Z",
+  "completed_at": "2026-12-16T03:40:00Z",
   "corridors": {
     "INR": [
       {
@@ -12,17 +12,17 @@
         "base": "AED",
         "quote": "INR",
         "amount_base": 1000.0,
-        "rate": 25.116304,
+        "rate": 25.074542,
         "fee_base": null,
-        "received_quote": 25116.304,
-        "effective_rate": 25.116304,
+        "received_quote": 25074.542,
+        "effective_rate": 25.074542,
         "delivery_estimate": null,
         "url": null,
         "status": "ok",
         "note": "Reference rate from Open ExchangeRate.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "wise",
@@ -30,9 +30,9 @@
         "base": "AED",
         "quote": "INR",
         "amount_base": 1000.0,
-        "rate": 25.0708,
+        "rate": 25.0551,
         "fee_base": null,
-        "received_quote": 25070.8,
+        "received_quote": 25055.1,
         "effective_rate": null,
         "delivery_estimate": "within minutes",
         "url": "https://wise.com",
@@ -40,7 +40,7 @@
         "note": "Mid-market rate; provider charges a transparent fee on top.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "aspora",
@@ -48,17 +48,17 @@
         "base": "AED",
         "quote": "INR",
         "amount_base": 1000.0,
-        "rate": 25.07,
+        "rate": 25.04,
         "fee_base": 0.0,
-        "received_quote": 25070.0,
-        "effective_rate": 25.07,
+        "received_quote": 25040.0,
+        "effective_rate": 25.04,
         "delivery_estimate": "within minutes",
         "url": "https://www.aspora.com/ae",
         "status": "ok",
         "note": null,
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "remitly",
@@ -76,7 +76,7 @@
         "note": "RuntimeError: Remitly merchandisingFacts JSON block not found on page \u2014 page structure may have changed.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "transfergo",
@@ -84,17 +84,17 @@
         "base": "AED",
         "quote": "INR",
         "amount_base": 1000.0,
-        "rate": 25.07899,
+        "rate": 25.05823,
         "fee_base": null,
-        "received_quote": 25078.99,
-        "effective_rate": 25.07899,
+        "received_quote": 25058.23,
+        "effective_rate": 25.05823,
         "delivery_estimate": "bank deposit, varies",
         "url": "https://www.transfergo.com/en-ae/send-money-from-united-arab-emirates/aed/india/inr",
         "status": "ok",
         "note": "Indicative rate from TransferGo public fx-rates API.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "al_ansari",
@@ -102,17 +102,17 @@
         "base": "AED",
         "quote": "INR",
         "amount_base": 1000.0,
-        "rate": 25.0,
+        "rate": 24.9377,
         "fee_base": null,
-        "received_quote": 25000.0,
-        "effective_rate": 25.0,
+        "received_quote": 24937.7,
+        "effective_rate": 24.9377,
         "delivery_estimate": "bank transfer",
         "url": "https://alansariexchange.com/",
         "status": "ok",
         "note": "Bank Transfer rate (BT) via WP-Ajax convertor.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:33Z"
+        "fetched_at": "2026-12-16T03:39:21Z"
       },
       {
         "provider_id": "al_dahab",
@@ -127,10 +127,10 @@
         "delivery_estimate": null,
         "url": null,
         "status": "error",
-        "note": "ConnectError: [Errno 101] Network is unreachable",
+        "note": "RuntimeError: Al Dahab: AED/INR not in marquee. Their ticker may not include this corridor today.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T08:00:01Z"
+        "fetched_at": "2026-12-16T03:39:21Z"
       },
       {
         "provider_id": "ahalia",
@@ -138,17 +138,17 @@
         "base": "AED",
         "quote": "INR",
         "amount_base": 1000.0,
-        "rate": 24.98,
+        "rate": 24.91,
         "fee_base": null,
-        "received_quote": 24980.0,
-        "effective_rate": 24.98,
+        "received_quote": 24910.0,
+        "effective_rate": 24.91,
         "delivery_estimate": null,
         "url": "https://ahaliaexchange.com/",
         "status": "ok",
         "note": "Customer transfer rate from cc_data inline JS.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "federal_exchange",
@@ -156,17 +156,17 @@
         "base": "AED",
         "quote": "INR",
         "amount_base": 1000.0,
-        "rate": 25.06,
+        "rate": 24.95,
         "fee_base": null,
-        "received_quote": 25060.0,
-        "effective_rate": 25.06,
+        "received_quote": 24950.0,
+        "effective_rate": 24.95,
         "delivery_estimate": null,
         "url": "https://www.federalexchange.ae/",
-        "status": "stale",
-        "note": "Last good fetch: 2026-12-14T10:34:29Z; current error: RuntimeError: Federal Exchange: 'INDIAN RUPEE' card not found on page. Their homepage structure may have changed.",
+        "status": "ok",
+        "note": "Daily rate from Federal Exchange homepage card.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-14T10:34:29Z"
+        "fetched_at": "2026-12-16T03:39:35Z"
       },
       {
         "provider_id": "gcc_exchange",
@@ -184,7 +184,7 @@
         "note": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://gccexchange.com/media/index.php/exchangerate/getexchangerate'\nFor more information check: https://developer.mozilla.org/en-US",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "index_exchange",
@@ -192,17 +192,17 @@
         "base": "AED",
         "quote": "INR",
         "amount_base": 1000.0,
-        "rate": 24.981264051961,
+        "rate": 24.906600249066,
         "fee_base": null,
-        "received_quote": 24981.264051961,
-        "effective_rate": 24.981264051961,
+        "received_quote": 24906.600249066,
+        "effective_rate": 24.906600249066,
         "delivery_estimate": "2 working days (per Index page)",
         "url": "https://www.indexexchange.ae/",
         "status": "ok",
         "note": "Indicative rate from indexexchange.ae homepage.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:20Z"
       },
       {
         "provider_id": "orient_exchange",
@@ -210,17 +210,17 @@
         "base": "AED",
         "quote": "INR",
         "amount_base": 1000.0,
-        "rate": 24.9688,
+        "rate": 24.9066,
         "fee_base": null,
-        "received_quote": 24968.800000000003,
-        "effective_rate": 24.9688,
+        "received_quote": 24906.600000000002,
+        "effective_rate": 24.9066,
         "delivery_estimate": null,
         "url": "https://www.orientexchange.com/Orient/CurrencyRates",
         "status": "ok",
-        "note": "Transfer rate from Orient public rates endpoint. Provider timestamp: 15 Dec 2026 09.45 AM.",
+        "note": "Transfer rate from Orient public rates endpoint. Provider timestamp: 15 Dec 2026 02.34 PM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:20Z"
       },
       {
         "provider_id": "lari",
@@ -228,17 +228,17 @@
         "base": "AED",
         "quote": "INR",
         "amount_base": 1000.0,
-        "rate": 25.0,
+        "rate": 24.96,
         "fee_base": null,
-        "received_quote": 25000.0,
-        "effective_rate": 25.0,
+        "received_quote": 24960.0,
+        "effective_rate": 24.96,
         "delivery_estimate": "branch / online transfer",
         "url": "https://www.lariexchange.com/",
         "status": "ok",
         "note": "Static homepage rate table.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:40Z"
+        "fetched_at": "2026-12-16T03:39:24Z"
       },
       {
         "provider_id": "sharaf",
@@ -246,17 +246,17 @@
         "base": "AED",
         "quote": "INR",
         "amount_base": 1000.0,
-        "rate": 24.98,
+        "rate": 24.9,
         "fee_base": null,
-        "received_quote": 24980.0,
-        "effective_rate": 24.98,
+        "received_quote": 24900.0,
+        "effective_rate": 24.9,
         "delivery_estimate": null,
         "url": "https://www.sharafexchange.ae/",
         "status": "ok",
-        "note": "Transfer rate from Sharaf Exchange public rates endpoint. Provider timestamp: 2026-12-14 05:11 PM.",
+        "note": "Transfer rate from Sharaf Exchange public rates endpoint. Provider timestamp: 2026-12-15 07:36 PM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:33Z"
+        "fetched_at": "2026-12-16T03:39:21Z"
       }
     ],
     "PKR": [
@@ -266,17 +266,17 @@
         "base": "AED",
         "quote": "PKR",
         "amount_base": 1000.0,
-        "rate": 75.381975,
+        "rate": 75.341854,
         "fee_base": null,
-        "received_quote": 75381.97499999999,
-        "effective_rate": 75.381975,
+        "received_quote": 75341.85399999999,
+        "effective_rate": 75.341854,
         "delivery_estimate": null,
         "url": null,
         "status": "ok",
         "note": "Reference rate from Open ExchangeRate.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "wise",
@@ -284,9 +284,9 @@
         "base": "AED",
         "quote": "PKR",
         "amount_base": 1000.0,
-        "rate": 75.2586,
+        "rate": 75.2668,
         "fee_base": null,
-        "received_quote": 75258.6,
+        "received_quote": 75266.8,
         "effective_rate": null,
         "delivery_estimate": "within minutes",
         "url": "https://wise.com",
@@ -294,7 +294,7 @@
         "note": "Mid-market rate; provider charges a transparent fee on top.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "aspora",
@@ -312,7 +312,7 @@
         "note": "RuntimeError: Aspora currently exposes only AED->INR; AED->PKR not supported.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:30Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "remitly",
@@ -330,7 +330,7 @@
         "note": "RuntimeError: Remitly scraper currently only handles AED->INR. AED->PKR would need a separate corridor page.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:30Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "transfergo",
@@ -338,17 +338,17 @@
         "base": "AED",
         "quote": "PKR",
         "amount_base": 1000.0,
-        "rate": 75.42394,
+        "rate": 75.14423,
         "fee_base": null,
-        "received_quote": 75423.94,
-        "effective_rate": 75.42394,
+        "received_quote": 75144.23,
+        "effective_rate": 75.14423,
         "delivery_estimate": "bank deposit, varies",
         "url": "https://www.transfergo.com/en-ae/send-money-from-united-arab-emirates/aed/india/inr",
         "status": "ok",
         "note": "Indicative rate from TransferGo public fx-rates API.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "al_ansari",
@@ -366,7 +366,7 @@
         "note": "Bank Transfer rate (BT) via WP-Ajax convertor.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:33Z"
+        "fetched_at": "2026-12-16T03:39:22Z"
       },
       {
         "provider_id": "al_dahab",
@@ -381,10 +381,10 @@
         "delivery_estimate": null,
         "url": null,
         "status": "error",
-        "note": "ConnectError: [Errno 101] Network is unreachable",
+        "note": "RuntimeError: Al Dahab: AED/PKR not in marquee. Their ticker may not include this corridor today.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T08:00:01Z"
+        "fetched_at": "2026-12-16T03:39:21Z"
       },
       {
         "provider_id": "ahalia",
@@ -392,17 +392,17 @@
         "base": "AED",
         "quote": "PKR",
         "amount_base": 1000.0,
-        "rate": 75.21,
+        "rate": 75.2,
         "fee_base": null,
-        "received_quote": 75210.0,
-        "effective_rate": 75.21,
+        "received_quote": 75200.0,
+        "effective_rate": 75.2,
         "delivery_estimate": null,
         "url": "https://ahaliaexchange.com/",
         "status": "ok",
         "note": "Customer transfer rate from cc_data inline JS.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "federal_exchange",
@@ -410,17 +410,17 @@
         "base": "AED",
         "quote": "PKR",
         "amount_base": 1000.0,
-        "rate": null,
+        "rate": 76.06,
         "fee_base": null,
-        "received_quote": null,
-        "effective_rate": null,
+        "received_quote": 76060.0,
+        "effective_rate": 76.06,
         "delivery_estimate": null,
-        "url": null,
-        "status": "error",
-        "note": "RuntimeError: Federal Exchange: 'PAKISTANI RUPEE' card not found on page. Their homepage structure may have changed.",
+        "url": "https://www.federalexchange.ae/",
+        "status": "ok",
+        "note": "Daily rate from Federal Exchange homepage card.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:37Z"
       },
       {
         "provider_id": "gcc_exchange",
@@ -438,7 +438,7 @@
         "note": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://gccexchange.com/media/index.php/exchangerate/getexchangerate'\nFor more information check: https://developer.mozilla.org/en-US",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "index_exchange",
@@ -456,7 +456,7 @@
         "note": "RuntimeError: Index Exchange scraper currently handles AED->INR only (homepage default); AED->PKR would need a different request shape.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "orient_exchange",
@@ -464,17 +464,17 @@
         "base": "AED",
         "quote": "PKR",
         "amount_base": 1000.0,
-        "rate": 75.2145,
+        "rate": 75.2004,
         "fee_base": null,
-        "received_quote": 75214.5,
-        "effective_rate": 75.2145,
+        "received_quote": 75200.40000000001,
+        "effective_rate": 75.2004,
         "delivery_estimate": null,
         "url": "https://www.orientexchange.com/Orient/CurrencyRates",
         "status": "ok",
-        "note": "Transfer rate from Orient public rates endpoint. Provider timestamp: 15 Dec 2026 09.45 AM.",
+        "note": "Transfer rate from Orient public rates endpoint. Provider timestamp: 15 Dec 2026 02.34 PM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:20Z"
       },
       {
         "provider_id": "lari",
@@ -492,7 +492,7 @@
         "note": "Static homepage rate table.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:41Z"
+        "fetched_at": "2026-12-16T03:39:25Z"
       },
       {
         "provider_id": "sharaf",
@@ -500,17 +500,17 @@
         "base": "AED",
         "quote": "PKR",
         "amount_base": 1000.0,
-        "rate": 75.21,
+        "rate": 75.2,
         "fee_base": null,
-        "received_quote": 75210.0,
-        "effective_rate": 75.21,
+        "received_quote": 75200.0,
+        "effective_rate": 75.2,
         "delivery_estimate": null,
         "url": "https://www.sharafexchange.ae/",
         "status": "ok",
-        "note": "Transfer rate from Sharaf Exchange public rates endpoint. Provider timestamp: 2026-12-10 06:45 PM.",
+        "note": "Transfer rate from Sharaf Exchange public rates endpoint. Provider timestamp: 2026-12-15 07:35 PM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:21Z"
       }
     ],
     "PHP": [
@@ -520,17 +520,17 @@
         "base": "AED",
         "quote": "PHP",
         "amount_base": 1000.0,
-        "rate": 17.470031,
+        "rate": 17.43512737,
         "fee_base": null,
-        "received_quote": 17470.031,
-        "effective_rate": 17.470031,
+        "received_quote": 17435.12737,
+        "effective_rate": 17.43512737,
         "delivery_estimate": null,
         "url": null,
         "status": "ok",
-        "note": "Reference rate from Open ExchangeRate.",
+        "note": "Reference rate from Google Finance.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "wise",
@@ -538,9 +538,9 @@
         "base": "AED",
         "quote": "PHP",
         "amount_base": 1000.0,
-        "rate": 17.4472,
+        "rate": 17.4404,
         "fee_base": null,
-        "received_quote": 17447.199999999997,
+        "received_quote": 17440.4,
         "effective_rate": null,
         "delivery_estimate": "within minutes",
         "url": "https://wise.com",
@@ -548,7 +548,7 @@
         "note": "Mid-market rate; provider charges a transparent fee on top.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "aspora",
@@ -566,7 +566,7 @@
         "note": "RuntimeError: Aspora currently exposes only AED->INR; AED->PHP not supported.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "remitly",
@@ -584,7 +584,7 @@
         "note": "RuntimeError: Remitly scraper currently only handles AED->INR. AED->PHP would need a separate corridor page.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "transfergo",
@@ -592,17 +592,17 @@
         "base": "AED",
         "quote": "PHP",
         "amount_base": 1000.0,
-        "rate": 17.4501,
+        "rate": 17.43513,
         "fee_base": null,
-        "received_quote": 17450.1,
-        "effective_rate": 17.4501,
+        "received_quote": 17435.13,
+        "effective_rate": 17.43513,
         "delivery_estimate": "bank deposit, varies",
         "url": "https://www.transfergo.com/en-ae/send-money-from-united-arab-emirates/aed/india/inr",
         "status": "ok",
         "note": "Indicative rate from TransferGo public fx-rates API.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "al_ansari",
@@ -610,17 +610,17 @@
         "base": "AED",
         "quote": "PHP",
         "amount_base": 1000.0,
-        "rate": 17.3611,
+        "rate": 17.331,
         "fee_base": null,
-        "received_quote": 17361.100000000002,
-        "effective_rate": 17.3611,
+        "received_quote": 17331.0,
+        "effective_rate": 17.331,
         "delivery_estimate": "bank transfer",
         "url": "https://alansariexchange.com/",
         "status": "ok",
         "note": "Bank Transfer rate (BT) via WP-Ajax convertor.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:34Z"
+        "fetched_at": "2026-12-16T03:39:22Z"
       },
       {
         "provider_id": "al_dahab",
@@ -635,10 +635,10 @@
         "delivery_estimate": null,
         "url": null,
         "status": "error",
-        "note": "ConnectError: [Errno 101] Network is unreachable",
+        "note": "RuntimeError: Al Dahab: AED/PHP not in marquee. Their ticker may not include this corridor today.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T08:00:01Z"
+        "fetched_at": "2026-12-16T03:39:21Z"
       },
       {
         "provider_id": "ahalia",
@@ -646,17 +646,17 @@
         "base": "AED",
         "quote": "PHP",
         "amount_base": 1000.0,
-        "rate": 17.44,
+        "rate": 17.47,
         "fee_base": null,
-        "received_quote": 17440.0,
-        "effective_rate": 17.44,
+        "received_quote": 17470.0,
+        "effective_rate": 17.47,
         "delivery_estimate": null,
         "url": "https://ahaliaexchange.com/",
         "status": "ok",
         "note": "Customer transfer rate from cc_data inline JS.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "federal_exchange",
@@ -670,11 +670,11 @@
         "effective_rate": 17.47,
         "delivery_estimate": null,
         "url": "https://www.federalexchange.ae/",
-        "status": "stale",
-        "note": "Last good fetch: 2026-12-14T10:34:29Z; current error: RuntimeError: Federal Exchange: 'PHILIPPINE PESO' card not found on page. Their homepage structure may have changed.",
+        "status": "ok",
+        "note": "Daily rate from Federal Exchange homepage card.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-14T10:34:29Z"
+        "fetched_at": "2026-12-16T03:39:35Z"
       },
       {
         "provider_id": "gcc_exchange",
@@ -692,7 +692,7 @@
         "note": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://gccexchange.com/media/index.php/exchangerate/getexchangerate'\nFor more information check: https://developer.mozilla.org/en-US",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:20Z"
       },
       {
         "provider_id": "index_exchange",
@@ -710,7 +710,7 @@
         "note": "RuntimeError: Index Exchange scraper currently handles AED->INR only (homepage default); AED->PHP would need a different request shape.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:31Z"
+        "fetched_at": "2026-12-16T03:39:19Z"
       },
       {
         "provider_id": "orient_exchange",
@@ -718,17 +718,17 @@
         "base": "AED",
         "quote": "PHP",
         "amount_base": 1000.0,
-        "rate": 17.4155,
+        "rate": 17.4034,
         "fee_base": null,
-        "received_quote": 17415.5,
-        "effective_rate": 17.4155,
+        "received_quote": 17403.4,
+        "effective_rate": 17.4034,
         "delivery_estimate": null,
         "url": "https://www.orientexchange.com/Orient/CurrencyRates",
         "status": "ok",
-        "note": "Transfer rate from Orient public rates endpoint. Provider timestamp: 15 Dec 2026 09.45 AM.",
+        "note": "Transfer rate from Orient public rates endpoint. Provider timestamp: 15 Dec 2026 02.34 PM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:20Z"
       },
       {
         "provider_id": "lari",
@@ -736,17 +736,17 @@
         "base": "AED",
         "quote": "PHP",
         "amount_base": 1000.0,
-        "rate": 17.42,
+        "rate": 17.38,
         "fee_base": null,
-        "received_quote": 17420.0,
-        "effective_rate": 17.42,
+        "received_quote": 17380.0,
+        "effective_rate": 17.38,
         "delivery_estimate": "branch / online transfer",
         "url": "https://www.lariexchange.com/",
         "status": "ok",
         "note": "Static homepage rate table.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:43Z"
+        "fetched_at": "2026-12-16T03:39:25Z"
       },
       {
         "provider_id": "sharaf",
@@ -754,17 +754,17 @@
         "base": "AED",
         "quote": "PHP",
         "amount_base": 1000.0,
-        "rate": 17.38,
+        "rate": 17.42,
         "fee_base": null,
-        "received_quote": 17380.0,
-        "effective_rate": 17.38,
+        "received_quote": 17420.0,
+        "effective_rate": 17.42,
         "delivery_estimate": null,
         "url": "https://www.sharafexchange.ae/",
         "status": "ok",
-        "note": "Transfer rate from Sharaf Exchange public rates endpoint. Provider timestamp: 2026-12-14 07:18 PM.",
+        "note": "Transfer rate from Sharaf Exchange public rates endpoint. Provider timestamp: 2026-12-15 07:36 PM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:33Z"
+        "fetched_at": "2026-12-16T03:39:21Z"
       }
     ],
     "BDT": [
@@ -774,17 +774,17 @@
         "base": "AED",
         "quote": "BDT",
         "amount_base": 1000.0,
-        "rate": 33.980754,
+        "rate": 33.9622356,
         "fee_base": null,
-        "received_quote": 33980.754,
-        "effective_rate": 33.980754,
+        "received_quote": 33962.2356,
+        "effective_rate": 33.9622356,
         "delivery_estimate": null,
         "url": null,
         "status": "ok",
-        "note": "Reference rate from Open ExchangeRate.",
+        "note": "Reference rate from Google Finance.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:20Z"
       },
       {
         "provider_id": "wise",
@@ -792,9 +792,9 @@
         "base": "AED",
         "quote": "BDT",
         "amount_base": 1000.0,
-        "rate": 34.0389,
+        "rate": 34.0426,
         "fee_base": null,
-        "received_quote": 34038.9,
+        "received_quote": 34042.6,
         "effective_rate": null,
         "delivery_estimate": "within minutes",
         "url": "https://wise.com",
@@ -802,7 +802,7 @@
         "note": "Mid-market rate; provider charges a transparent fee on top.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:20Z"
       },
       {
         "provider_id": "aspora",
@@ -820,7 +820,7 @@
         "note": "RuntimeError: Aspora currently exposes only AED->INR; AED->BDT not supported.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:20Z"
       },
       {
         "provider_id": "remitly",
@@ -838,7 +838,7 @@
         "note": "RuntimeError: Remitly scraper currently only handles AED->INR. AED->BDT would need a separate corridor page.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:20Z"
       },
       {
         "provider_id": "transfergo",
@@ -846,17 +846,17 @@
         "base": "AED",
         "quote": "BDT",
         "amount_base": 1000.0,
-        "rate": 34.00713,
+        "rate": 33.96225,
         "fee_base": null,
-        "received_quote": 34007.13,
-        "effective_rate": 34.00713,
+        "received_quote": 33962.25,
+        "effective_rate": 33.96225,
         "delivery_estimate": "bank deposit, varies",
         "url": "https://www.transfergo.com/en-ae/send-money-from-united-arab-emirates/aed/india/inr",
         "status": "ok",
         "note": "Indicative rate from TransferGo public fx-rates API.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:20Z"
       },
       {
         "provider_id": "al_ansari",
@@ -874,7 +874,7 @@
         "note": "Bank Transfer rate (BT) via WP-Ajax convertor.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:34Z"
+        "fetched_at": "2026-12-16T03:39:23Z"
       },
       {
         "provider_id": "al_dahab",
@@ -889,10 +889,10 @@
         "delivery_estimate": null,
         "url": null,
         "status": "error",
-        "note": "ConnectError: [Errno 101] Network is unreachable",
+        "note": "RuntimeError: Al Dahab: AED/BDT not in marquee. Their ticker may not include this corridor today.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T08:00:02Z"
+        "fetched_at": "2026-12-16T03:39:22Z"
       },
       {
         "provider_id": "ahalia",
@@ -910,7 +910,7 @@
         "note": "Customer transfer rate from cc_data inline JS.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:20Z"
       },
       {
         "provider_id": "federal_exchange",
@@ -918,17 +918,17 @@
         "base": "AED",
         "quote": "BDT",
         "amount_base": 1000.0,
-        "rate": 34.03,
+        "rate": 34.04,
         "fee_base": null,
-        "received_quote": 34030.0,
-        "effective_rate": 34.03,
+        "received_quote": 34040.0,
+        "effective_rate": 34.04,
         "delivery_estimate": null,
         "url": "https://www.federalexchange.ae/",
-        "status": "stale",
-        "note": "Last good fetch: 2026-12-14T10:34:30Z; current error: RuntimeError: Federal Exchange: 'BANGLADESHI TAKA' card not found on page. Their homepage structure may have changed.",
+        "status": "ok",
+        "note": "Daily rate from Federal Exchange homepage card.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-14T10:34:30Z"
+        "fetched_at": "2026-12-16T03:39:37Z"
       },
       {
         "provider_id": "gcc_exchange",
@@ -946,7 +946,7 @@
         "note": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://gccexchange.com/media/index.php/exchangerate/getexchangerate'\nFor more information check: https://developer.mozilla.org/en-US",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:21Z"
       },
       {
         "provider_id": "index_exchange",
@@ -964,7 +964,7 @@
         "note": "RuntimeError: Index Exchange scraper currently handles AED->INR only (homepage default); AED->BDT would need a different request shape.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:20Z"
       },
       {
         "provider_id": "orient_exchange",
@@ -979,10 +979,10 @@
         "delivery_estimate": null,
         "url": "https://www.orientexchange.com/Orient/CurrencyRates",
         "status": "ok",
-        "note": "Transfer rate from Orient public rates endpoint. Provider timestamp: 15 Dec 2026 09.45 AM.",
+        "note": "Transfer rate from Orient public rates endpoint. Provider timestamp: 15 Dec 2026 02.34 PM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:33Z"
+        "fetched_at": "2026-12-16T03:39:21Z"
       },
       {
         "provider_id": "lari",
@@ -1000,7 +1000,7 @@
         "note": "Static homepage rate table.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:39Z"
+        "fetched_at": "2026-12-16T03:39:26Z"
       },
       {
         "provider_id": "sharaf",
@@ -1018,7 +1018,7 @@
         "note": "Transfer rate from Sharaf Exchange public rates endpoint. Provider timestamp: 2026-12-11 07:33 PM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:33Z"
+        "fetched_at": "2026-12-16T03:39:22Z"
       }
     ],
     "EGP": [
@@ -1028,17 +1028,17 @@
         "base": "AED",
         "quote": "EGP",
         "amount_base": 1000.0,
-        "rate": 14.773081,
+        "rate": 14.770144,
         "fee_base": null,
-        "received_quote": 14773.081,
-        "effective_rate": 14.773081,
+        "received_quote": 14770.144,
+        "effective_rate": 14.770144,
         "delivery_estimate": null,
         "url": null,
         "status": "ok",
         "note": "Reference rate from Open ExchangeRate.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:21Z"
       },
       {
         "provider_id": "wise",
@@ -1046,9 +1046,9 @@
         "base": "AED",
         "quote": "EGP",
         "amount_base": 1000.0,
-        "rate": 14.7972,
+        "rate": 14.7688,
         "fee_base": null,
-        "received_quote": 14797.2,
+        "received_quote": 14768.800000000001,
         "effective_rate": null,
         "delivery_estimate": "within minutes",
         "url": "https://wise.com",
@@ -1056,7 +1056,7 @@
         "note": "Mid-market rate; provider charges a transparent fee on top.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:21Z"
       },
       {
         "provider_id": "aspora",
@@ -1074,7 +1074,7 @@
         "note": "RuntimeError: Aspora currently exposes only AED->INR; AED->EGP not supported.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:21Z"
       },
       {
         "provider_id": "remitly",
@@ -1092,7 +1092,7 @@
         "note": "RuntimeError: Remitly scraper currently only handles AED->INR. AED->EGP would need a separate corridor page.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:32Z"
+        "fetched_at": "2026-12-16T03:39:21Z"
       },
       {
         "provider_id": "transfergo",
@@ -1100,17 +1100,17 @@
         "base": "AED",
         "quote": "EGP",
         "amount_base": 1000.0,
-        "rate": 14.79093,
+        "rate": 14.77024,
         "fee_base": null,
-        "received_quote": 14790.93,
-        "effective_rate": 14.79093,
+        "received_quote": 14770.24,
+        "effective_rate": 14.77024,
         "delivery_estimate": "bank deposit, varies",
         "url": "https://www.transfergo.com/en-ae/send-money-from-united-arab-emirates/aed/india/inr",
         "status": "ok",
         "note": "Indicative rate from TransferGo public fx-rates API.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:33Z"
+        "fetched_at": "2026-12-16T03:39:21Z"
       },
       {
         "provider_id": "al_ansari",
@@ -1128,7 +1128,7 @@
         "note": "Bank Transfer rate (BT) via WP-Ajax convertor.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:24Z"
       },
       {
         "provider_id": "al_dahab",
@@ -1143,10 +1143,10 @@
         "delivery_estimate": null,
         "url": null,
         "status": "error",
-        "note": "ConnectError: [Errno 101] Network is unreachable",
+        "note": "RuntimeError: Al Dahab: AED/EGP not in marquee. Their ticker may not include this corridor today.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T08:00:03Z"
+        "fetched_at": "2026-12-16T03:39:23Z"
       },
       {
         "provider_id": "ahalia",
@@ -1164,7 +1164,7 @@
         "note": "RuntimeError: Ahalia: no cc_data key for EGP. Add to _CC_KEY in scrapers/ahalia.py.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:33Z"
+        "fetched_at": "2026-12-16T03:39:21Z"
       },
       {
         "provider_id": "federal_exchange",
@@ -1172,17 +1172,17 @@
         "base": "AED",
         "quote": "EGP",
         "amount_base": 1000.0,
-        "rate": 14.71,
+        "rate": 14.78,
         "fee_base": null,
-        "received_quote": 14710.0,
-        "effective_rate": 14.71,
+        "received_quote": 14780.0,
+        "effective_rate": 14.78,
         "delivery_estimate": null,
         "url": "https://www.federalexchange.ae/",
-        "status": "stale",
-        "note": "Last good fetch: 2026-12-14T10:34:29Z; current error: RuntimeError: Federal Exchange: 'EGYPTIAN POUND' card not found on page. Their homepage structure may have changed.",
+        "status": "ok",
+        "note": "Daily rate from Federal Exchange homepage card.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-14T10:34:29Z"
+        "fetched_at": "2026-12-16T03:39:39Z"
       },
       {
         "provider_id": "gcc_exchange",
@@ -1200,7 +1200,7 @@
         "note": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://gccexchange.com/media/index.php/exchangerate/getexchangerate'\nFor more information check: https://developer.mozilla.org/en-US",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:33Z"
+        "fetched_at": "2026-12-16T03:39:22Z"
       },
       {
         "provider_id": "index_exchange",
@@ -1218,7 +1218,7 @@
         "note": "RuntimeError: Index Exchange scraper currently handles AED->INR only (homepage default); AED->EGP would need a different request shape.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:33Z"
+        "fetched_at": "2026-12-16T03:39:21Z"
       },
       {
         "provider_id": "orient_exchange",
@@ -1236,7 +1236,7 @@
         "note": "RuntimeError: Orient Exchange EGP rate out of plausible range: 0.0",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:34Z"
+        "fetched_at": "2026-12-16T03:39:22Z"
       },
       {
         "provider_id": "lari",
@@ -1244,17 +1244,17 @@
         "base": "AED",
         "quote": "EGP",
         "amount_base": 1000.0,
-        "rate": 14.68,
+        "rate": 14.7,
         "fee_base": null,
-        "received_quote": 14680.0,
-        "effective_rate": 14.68,
+        "received_quote": 14700.0,
+        "effective_rate": 14.7,
         "delivery_estimate": "branch / online transfer",
         "url": "https://www.lariexchange.com/",
         "status": "ok",
         "note": "Static homepage rate table.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:39Z"
+        "fetched_at": "2026-12-16T03:39:27Z"
       },
       {
         "provider_id": "sharaf",
@@ -1272,7 +1272,7 @@
         "note": "Transfer rate from Sharaf Exchange public rates endpoint. Provider timestamp: 2026-11-03 09:27 AM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:34Z"
+        "fetched_at": "2026-12-16T03:39:23Z"
       }
     ],
     "USD": [
@@ -1282,17 +1282,17 @@
         "base": "AED",
         "quote": "USD",
         "amount_base": 1000.0,
-        "rate": 0.272294,
+        "rate": 0.2722941,
         "fee_base": null,
-        "received_quote": 272.294,
-        "effective_rate": 0.272294,
+        "received_quote": 272.29409999999996,
+        "effective_rate": 0.2722941,
         "delivery_estimate": null,
         "url": null,
         "status": "ok",
-        "note": "Reference rate from Open ExchangeRate.",
+        "note": "Reference rate from Google Finance.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:33Z"
+        "fetched_at": "2026-12-16T03:39:22Z"
       },
       {
         "provider_id": "wise",
@@ -1300,9 +1300,9 @@
         "base": "AED",
         "quote": "USD",
         "amount_base": 1000.0,
-        "rate": 0.272257,
+        "rate": 0.272287,
         "fee_base": null,
-        "received_quote": 272.257,
+        "received_quote": 272.287,
         "effective_rate": null,
         "delivery_estimate": "within minutes",
         "url": "https://wise.com",
@@ -1310,7 +1310,7 @@
         "note": "Mid-market rate; provider charges a transparent fee on top.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:33Z"
+        "fetched_at": "2026-12-16T03:39:22Z"
       },
       {
         "provider_id": "aspora",
@@ -1328,7 +1328,7 @@
         "note": "RuntimeError: Aspora currently exposes only AED->INR; AED->USD not supported.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:33Z"
+        "fetched_at": "2026-12-16T03:39:22Z"
       },
       {
         "provider_id": "remitly",
@@ -1346,7 +1346,7 @@
         "note": "RuntimeError: Remitly scraper currently only handles AED->INR. AED->USD would need a separate corridor page.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:33Z"
+        "fetched_at": "2026-12-16T03:39:22Z"
       },
       {
         "provider_id": "transfergo",
@@ -1364,7 +1364,7 @@
         "note": "Indicative rate from TransferGo public fx-rates API.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:33Z"
+        "fetched_at": "2026-12-16T03:39:22Z"
       },
       {
         "provider_id": "al_ansari",
@@ -1382,7 +1382,7 @@
         "note": "Bank Transfer rate (BT) via WP-Ajax convertor.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:36Z"
+        "fetched_at": "2026-12-16T03:39:24Z"
       },
       {
         "provider_id": "al_dahab",
@@ -1397,10 +1397,10 @@
         "delivery_estimate": null,
         "url": null,
         "status": "error",
-        "note": "ConnectError: [Errno 101] Network is unreachable",
+        "note": "RuntimeError: Al Dahab: AED/USD not in marquee. Their ticker may not include this corridor today.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T08:00:03Z"
+        "fetched_at": "2026-12-16T03:39:24Z"
       },
       {
         "provider_id": "ahalia",
@@ -1418,7 +1418,7 @@
         "note": "RuntimeError: Ahalia: no cc_data key for USD. Add to _CC_KEY in scrapers/ahalia.py.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:33Z"
+        "fetched_at": "2026-12-16T03:39:22Z"
       },
       {
         "provider_id": "federal_exchange",
@@ -1436,7 +1436,7 @@
         "note": "RuntimeError: Federal Exchange: 'US DOLLAR' card not found on page. Their homepage structure may have changed.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:40Z"
       },
       {
         "provider_id": "gcc_exchange",
@@ -1454,7 +1454,7 @@
         "note": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://gccexchange.com/media/index.php/exchangerate/getexchangerate'\nFor more information check: https://developer.mozilla.org/en-US",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:34Z"
+        "fetched_at": "2026-12-16T03:39:23Z"
       },
       {
         "provider_id": "index_exchange",
@@ -1472,7 +1472,7 @@
         "note": "RuntimeError: Index Exchange scraper currently handles AED->INR only (homepage default); AED->USD would need a different request shape.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:34Z"
+        "fetched_at": "2026-12-16T03:39:22Z"
       },
       {
         "provider_id": "orient_exchange",
@@ -1487,10 +1487,10 @@
         "delivery_estimate": null,
         "url": "https://www.orientexchange.com/Orient/CurrencyRates",
         "status": "ok",
-        "note": "Transfer rate from Orient public rates endpoint. Provider timestamp: 15 Dec 2026 09.45 AM.",
+        "note": "Transfer rate from Orient public rates endpoint. Provider timestamp: 15 Dec 2026 02.34 PM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:23Z"
       },
       {
         "provider_id": "lari",
@@ -1508,7 +1508,7 @@
         "note": "Static homepage rate table.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:40Z"
+        "fetched_at": "2026-12-16T03:39:28Z"
       },
       {
         "provider_id": "sharaf",
@@ -1526,7 +1526,7 @@
         "note": "Transfer rate from Sharaf Exchange public rates endpoint. Provider timestamp: 2024-12-25 01:10 PM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:24Z"
       }
     ],
     "EUR": [
@@ -1536,17 +1536,17 @@
         "base": "AED",
         "quote": "EUR",
         "amount_base": 1000.0,
-        "rate": 0.253627,
+        "rate": 0.25315,
         "fee_base": null,
-        "received_quote": 253.62699999999998,
-        "effective_rate": 0.253627,
+        "received_quote": 253.14999999999998,
+        "effective_rate": 0.25315,
         "delivery_estimate": null,
         "url": null,
         "status": "ok",
-        "note": "Reference rate from Google Finance.",
+        "note": "Reference rate from Open ExchangeRate.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:23Z"
       },
       {
         "provider_id": "wise",
@@ -1554,9 +1554,9 @@
         "base": "AED",
         "quote": "EUR",
         "amount_base": 1000.0,
-        "rate": 0.253593,
+        "rate": 0.253514,
         "fee_base": null,
-        "received_quote": 253.59300000000002,
+        "received_quote": 253.514,
         "effective_rate": null,
         "delivery_estimate": "within minutes",
         "url": "https://wise.com",
@@ -1564,7 +1564,7 @@
         "note": "Mid-market rate; provider charges a transparent fee on top.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:23Z"
       },
       {
         "provider_id": "aspora",
@@ -1582,7 +1582,7 @@
         "note": "RuntimeError: Aspora currently exposes only AED->INR; AED->EUR not supported.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:23Z"
       },
       {
         "provider_id": "remitly",
@@ -1600,7 +1600,7 @@
         "note": "RuntimeError: Remitly scraper currently only handles AED->INR. AED->EUR would need a separate corridor page.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:23Z"
       },
       {
         "provider_id": "transfergo",
@@ -1608,17 +1608,17 @@
         "base": "AED",
         "quote": "EUR",
         "amount_base": 1000.0,
-        "rate": 0.25365,
+        "rate": 0.25352,
         "fee_base": null,
-        "received_quote": 253.64999999999998,
-        "effective_rate": 0.25365,
+        "received_quote": 253.52,
+        "effective_rate": 0.25352,
         "delivery_estimate": "bank deposit, varies",
         "url": "https://www.transfergo.com/en-ae/send-money-from-united-arab-emirates/aed/india/inr",
         "status": "ok",
         "note": "Indicative rate from TransferGo public fx-rates API.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:23Z"
       },
       {
         "provider_id": "al_ansari",
@@ -1636,7 +1636,7 @@
         "note": "RuntimeError: Al Ansari: no internal currency code for EUR",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:23Z"
       },
       {
         "provider_id": "al_dahab",
@@ -1651,10 +1651,10 @@
         "delivery_estimate": null,
         "url": null,
         "status": "error",
-        "note": "ConnectError: [Errno 101] Network is unreachable",
+        "note": "RuntimeError: Al Dahab: AED/EUR not in marquee. Their ticker may not include this corridor today.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T08:00:05Z"
+        "fetched_at": "2026-12-16T03:39:25Z"
       },
       {
         "provider_id": "ahalia",
@@ -1672,7 +1672,7 @@
         "note": "RuntimeError: Ahalia: no cc_data key for EUR. Add to _CC_KEY in scrapers/ahalia.py.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:23Z"
       },
       {
         "provider_id": "federal_exchange",
@@ -1690,7 +1690,7 @@
         "note": "RuntimeError: Federal Exchange: 'EURO' card not found on page. Their homepage structure may have changed.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:35Z"
       },
       {
         "provider_id": "gcc_exchange",
@@ -1708,7 +1708,7 @@
         "note": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://gccexchange.com/media/index.php/exchangerate/getexchangerate'\nFor more information check: https://developer.mozilla.org/en-US",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:23Z"
       },
       {
         "provider_id": "index_exchange",
@@ -1726,7 +1726,7 @@
         "note": "RuntimeError: Index Exchange scraper currently handles AED->INR only (homepage default); AED->EUR would need a different request shape.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:23Z"
       },
       {
         "provider_id": "orient_exchange",
@@ -1734,17 +1734,17 @@
         "base": "AED",
         "quote": "EUR",
         "amount_base": 1000.0,
-        "rate": 0.2514,
+        "rate": 0.2513,
         "fee_base": null,
-        "received_quote": 251.4,
-        "effective_rate": 0.2514,
+        "received_quote": 251.3,
+        "effective_rate": 0.2513,
         "delivery_estimate": null,
         "url": "https://www.orientexchange.com/Orient/CurrencyRates",
         "status": "ok",
-        "note": "Transfer rate from Orient public rates endpoint. Provider timestamp: 15 Dec 2026 09.45 AM.",
+        "note": "Transfer rate from Orient public rates endpoint. Provider timestamp: 15 Dec 2026 02.34 PM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:24Z"
       },
       {
         "provider_id": "lari",
@@ -1762,7 +1762,7 @@
         "note": "Static homepage rate table.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:41Z"
+        "fetched_at": "2026-12-16T03:39:29Z"
       },
       {
         "provider_id": "sharaf",
@@ -1770,17 +1770,17 @@
         "base": "AED",
         "quote": "EUR",
         "amount_base": 1000.0,
-        "rate": 0.248,
+        "rate": 0.2485,
         "fee_base": null,
-        "received_quote": 248.0,
-        "effective_rate": 0.248,
+        "received_quote": 248.5,
+        "effective_rate": 0.2485,
         "delivery_estimate": null,
         "url": "https://www.sharafexchange.ae/",
         "status": "ok",
-        "note": "Transfer rate from Sharaf Exchange public rates endpoint. Provider timestamp: 2026-12-14 07:21 PM.",
+        "note": "Transfer rate from Sharaf Exchange public rates endpoint. Provider timestamp: 2026-12-15 07:38 PM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:36Z"
+        "fetched_at": "2026-12-16T03:39:25Z"
       }
     ],
     "GBP": [
@@ -1790,17 +1790,17 @@
         "base": "AED",
         "quote": "GBP",
         "amount_base": 1000.0,
-        "rate": 0.2119932,
+        "rate": 0.21207,
         "fee_base": null,
-        "received_quote": 211.9932,
-        "effective_rate": 0.2119932,
+        "received_quote": 212.07000000000002,
+        "effective_rate": 0.21207,
         "delivery_estimate": null,
         "url": null,
         "status": "ok",
-        "note": "Reference rate from Google Finance.",
+        "note": "Reference rate from Open ExchangeRate.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:24Z"
       },
       {
         "provider_id": "wise",
@@ -1808,9 +1808,9 @@
         "base": "AED",
         "quote": "GBP",
         "amount_base": 1000.0,
-        "rate": 0.21222,
+        "rate": 0.212367,
         "fee_base": null,
-        "received_quote": 212.22,
+        "received_quote": 212.367,
         "effective_rate": null,
         "delivery_estimate": "within minutes",
         "url": "https://wise.com",
@@ -1818,7 +1818,7 @@
         "note": "Mid-market rate; provider charges a transparent fee on top.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:24Z"
       },
       {
         "provider_id": "aspora",
@@ -1836,7 +1836,7 @@
         "note": "RuntimeError: Aspora currently exposes only AED->INR; AED->GBP not supported.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:24Z"
       },
       {
         "provider_id": "remitly",
@@ -1854,7 +1854,7 @@
         "note": "RuntimeError: Remitly scraper currently only handles AED->INR. AED->GBP would need a separate corridor page.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:24Z"
       },
       {
         "provider_id": "transfergo",
@@ -1862,17 +1862,17 @@
         "base": "AED",
         "quote": "GBP",
         "amount_base": 1000.0,
-        "rate": 0.21225,
+        "rate": 0.21237,
         "fee_base": null,
-        "received_quote": 212.25,
-        "effective_rate": 0.21225,
+        "received_quote": 212.37,
+        "effective_rate": 0.21237,
         "delivery_estimate": "bank deposit, varies",
         "url": "https://www.transfergo.com/en-ae/send-money-from-united-arab-emirates/aed/india/inr",
         "status": "ok",
         "note": "Indicative rate from TransferGo public fx-rates API.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:24Z"
       },
       {
         "provider_id": "al_ansari",
@@ -1890,7 +1890,7 @@
         "note": "RuntimeError: Al Ansari: no internal currency code for GBP",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:24Z"
       },
       {
         "provider_id": "al_dahab",
@@ -1905,10 +1905,10 @@
         "delivery_estimate": null,
         "url": null,
         "status": "error",
-        "note": "ConnectError: [Errno 101] Network is unreachable",
+        "note": "RuntimeError: Al Dahab: AED/GBP not in marquee. Their ticker may not include this corridor today.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T08:00:05Z"
+        "fetched_at": "2026-12-16T03:39:26Z"
       },
       {
         "provider_id": "ahalia",
@@ -1926,7 +1926,7 @@
         "note": "RuntimeError: Ahalia: no cc_data key for GBP. Add to _CC_KEY in scrapers/ahalia.py.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:24Z"
       },
       {
         "provider_id": "federal_exchange",
@@ -1944,7 +1944,7 @@
         "note": "RuntimeError: Federal Exchange: 'POUND STERLING' card not found on page. Their homepage structure may have changed.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:36Z"
+        "fetched_at": "2026-12-16T03:39:40Z"
       },
       {
         "provider_id": "gcc_exchange",
@@ -1962,7 +1962,7 @@
         "note": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://gccexchange.com/media/index.php/exchangerate/getexchangerate'\nFor more information check: https://developer.mozilla.org/en-US",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:36Z"
+        "fetched_at": "2026-12-16T03:39:25Z"
       },
       {
         "provider_id": "index_exchange",
@@ -1980,7 +1980,7 @@
         "note": "RuntimeError: Index Exchange scraper currently handles AED->INR only (homepage default); AED->GBP would need a different request shape.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:35Z"
+        "fetched_at": "2026-12-16T03:39:24Z"
       },
       {
         "provider_id": "orient_exchange",
@@ -1988,17 +1988,17 @@
         "base": "AED",
         "quote": "GBP",
         "amount_base": 1000.0,
-        "rate": 0.2105,
+        "rate": 0.2106,
         "fee_base": null,
-        "received_quote": 210.5,
-        "effective_rate": 0.2105,
+        "received_quote": 210.60000000000002,
+        "effective_rate": 0.2106,
         "delivery_estimate": null,
         "url": "https://www.orientexchange.com/Orient/CurrencyRates",
         "status": "ok",
-        "note": "Transfer rate from Orient public rates endpoint. Provider timestamp: 15 Dec 2026 09.45 AM.",
+        "note": "Transfer rate from Orient public rates endpoint. Provider timestamp: 15 Dec 2026 02.34 PM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:36Z"
+        "fetched_at": "2026-12-16T03:39:25Z"
       },
       {
         "provider_id": "lari",
@@ -2016,7 +2016,7 @@
         "note": "Static homepage rate table.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:42Z"
+        "fetched_at": "2026-12-16T03:39:31Z"
       },
       {
         "provider_id": "sharaf",
@@ -2024,17 +2024,17 @@
         "base": "AED",
         "quote": "GBP",
         "amount_base": 1000.0,
-        "rate": 0.2079,
+        "rate": 0.2088,
         "fee_base": null,
-        "received_quote": 207.9,
-        "effective_rate": 0.2079,
+        "received_quote": 208.8,
+        "effective_rate": 0.2088,
         "delivery_estimate": null,
         "url": "https://www.sharafexchange.ae/",
         "status": "ok",
-        "note": "Transfer rate from Sharaf Exchange public rates endpoint. Provider timestamp: 2026-12-14 07:21 PM.",
+        "note": "Transfer rate from Sharaf Exchange public rates endpoint. Provider timestamp: 2026-12-15 07:38 PM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:37Z"
+        "fetched_at": "2026-12-16T03:39:26Z"
       }
     ],
     "NPR": [
@@ -2044,17 +2044,17 @@
         "base": "AED",
         "quote": "NPR",
         "amount_base": 1000.0,
-        "rate": 40.19046976,
+        "rate": 39.95379498,
         "fee_base": null,
-        "received_quote": 40190.46976,
-        "effective_rate": 40.19046976,
+        "received_quote": 39953.79498,
+        "effective_rate": 39.95379498,
         "delivery_estimate": null,
         "url": null,
         "status": "ok",
         "note": "Reference rate from Google Finance.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:36Z"
+        "fetched_at": "2026-12-16T03:39:25Z"
       },
       {
         "provider_id": "wise",
@@ -2062,9 +2062,9 @@
         "base": "AED",
         "quote": "NPR",
         "amount_base": 1000.0,
-        "rate": 40.1239,
+        "rate": 40.086,
         "fee_base": null,
-        "received_quote": 40123.9,
+        "received_quote": 40086.0,
         "effective_rate": null,
         "delivery_estimate": "within minutes",
         "url": "https://wise.com",
@@ -2072,7 +2072,7 @@
         "note": "Mid-market rate; provider charges a transparent fee on top.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:36Z"
+        "fetched_at": "2026-12-16T03:39:25Z"
       },
       {
         "provider_id": "aspora",
@@ -2090,7 +2090,7 @@
         "note": "RuntimeError: Aspora currently exposes only AED->INR; AED->NPR not supported.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:36Z"
+        "fetched_at": "2026-12-16T03:39:25Z"
       },
       {
         "provider_id": "remitly",
@@ -2108,7 +2108,7 @@
         "note": "RuntimeError: Remitly scraper currently only handles AED->INR. AED->NPR would need a separate corridor page.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:36Z"
+        "fetched_at": "2026-12-16T03:39:25Z"
       },
       {
         "provider_id": "transfergo",
@@ -2116,17 +2116,17 @@
         "base": "AED",
         "quote": "NPR",
         "amount_base": 1000.0,
-        "rate": 40.19045,
+        "rate": 39.9538,
         "fee_base": null,
-        "received_quote": 40190.45,
-        "effective_rate": 40.19045,
+        "received_quote": 39953.8,
+        "effective_rate": 39.9538,
         "delivery_estimate": "bank deposit, varies",
         "url": "https://www.transfergo.com/en-ae/send-money-from-united-arab-emirates/aed/india/inr",
         "status": "ok",
         "note": "Indicative rate from TransferGo public fx-rates API.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:36Z"
+        "fetched_at": "2026-12-16T03:39:25Z"
       },
       {
         "provider_id": "al_ansari",
@@ -2144,7 +2144,7 @@
         "note": "RuntimeError: Al Ansari: no internal currency code for NPR",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:36Z"
+        "fetched_at": "2026-12-16T03:39:25Z"
       },
       {
         "provider_id": "al_dahab",
@@ -2159,10 +2159,10 @@
         "delivery_estimate": null,
         "url": null,
         "status": "error",
-        "note": "ConnectError: [Errno 101] Network is unreachable",
+        "note": "RuntimeError: Al Dahab: AED/NPR not in marquee. Their ticker may not include this corridor today.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T08:00:06Z"
+        "fetched_at": "2026-12-16T03:39:27Z"
       },
       {
         "provider_id": "ahalia",
@@ -2180,7 +2180,7 @@
         "note": "Customer transfer rate from cc_data inline JS.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:36Z"
+        "fetched_at": "2026-12-16T03:39:25Z"
       },
       {
         "provider_id": "federal_exchange",
@@ -2198,7 +2198,7 @@
         "note": "RuntimeError: Federal Exchange: 'NEPALI RUPEE' card not found on page. Their homepage structure may have changed.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:37Z"
+        "fetched_at": "2026-12-16T03:39:35Z"
       },
       {
         "provider_id": "gcc_exchange",
@@ -2216,7 +2216,7 @@
         "note": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://gccexchange.com/media/index.php/exchangerate/getexchangerate'\nFor more information check: https://developer.mozilla.org/en-US",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:37Z"
+        "fetched_at": "2026-12-16T03:39:26Z"
       },
       {
         "provider_id": "index_exchange",
@@ -2234,7 +2234,7 @@
         "note": "RuntimeError: Index Exchange scraper currently handles AED->INR only (homepage default); AED->NPR would need a different request shape.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:37Z"
+        "fetched_at": "2026-12-16T03:39:25Z"
       },
       {
         "provider_id": "orient_exchange",
@@ -2242,17 +2242,17 @@
         "base": "AED",
         "quote": "NPR",
         "amount_base": 1000.0,
-        "rate": 39.96,
+        "rate": 40.0,
         "fee_base": null,
-        "received_quote": 39960.0,
-        "effective_rate": 39.96,
+        "received_quote": 40000.0,
+        "effective_rate": 40.0,
         "delivery_estimate": null,
         "url": "https://www.orientexchange.com/Orient/CurrencyRates",
         "status": "ok",
-        "note": "Transfer rate from Orient public rates endpoint. Provider timestamp: 15 Dec 2026 09.45 AM.",
+        "note": "Transfer rate from Orient public rates endpoint. Provider timestamp: 15 Dec 2026 02.34 PM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:38Z"
+        "fetched_at": "2026-12-16T03:39:26Z"
       },
       {
         "provider_id": "lari",
@@ -2270,7 +2270,7 @@
         "note": "Static homepage rate table.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:43Z"
+        "fetched_at": "2026-12-16T03:39:31Z"
       },
       {
         "provider_id": "sharaf",
@@ -2278,17 +2278,17 @@
         "base": "AED",
         "quote": "NPR",
         "amount_base": 1000.0,
-        "rate": 40.04,
+        "rate": 40.0,
         "fee_base": null,
-        "received_quote": 40040.0,
-        "effective_rate": 40.04,
+        "received_quote": 40000.0,
+        "effective_rate": 40.0,
         "delivery_estimate": null,
         "url": "https://www.sharafexchange.ae/",
         "status": "ok",
-        "note": "Transfer rate from Sharaf Exchange public rates endpoint. Provider timestamp: 2026-12-14 07:18 PM.",
+        "note": "Transfer rate from Sharaf Exchange public rates endpoint. Provider timestamp: 2026-12-15 07:36 PM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:38Z"
+        "fetched_at": "2026-12-16T03:39:26Z"
       }
     ],
     "LKR": [
@@ -2298,17 +2298,17 @@
         "base": "AED",
         "quote": "LKR",
         "amount_base": 1000.0,
-        "rate": 90.79850251,
+        "rate": 90.53729812,
         "fee_base": null,
-        "received_quote": 90798.50251,
-        "effective_rate": 90.79850251,
+        "received_quote": 90537.29812,
+        "effective_rate": 90.53729812,
         "delivery_estimate": null,
         "url": null,
         "status": "ok",
         "note": "Reference rate from Google Finance.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:38Z"
+        "fetched_at": "2026-12-16T03:39:26Z"
       },
       {
         "provider_id": "wise",
@@ -2316,9 +2316,9 @@
         "base": "AED",
         "quote": "LKR",
         "amount_base": 1000.0,
-        "rate": 90.6888,
+        "rate": 90.6783,
         "fee_base": null,
-        "received_quote": 90688.8,
+        "received_quote": 90678.29999999999,
         "effective_rate": null,
         "delivery_estimate": "within minutes",
         "url": "https://wise.com",
@@ -2326,7 +2326,7 @@
         "note": "Mid-market rate; provider charges a transparent fee on top.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:38Z"
+        "fetched_at": "2026-12-16T03:39:26Z"
       },
       {
         "provider_id": "aspora",
@@ -2344,7 +2344,7 @@
         "note": "RuntimeError: Aspora currently exposes only AED->INR; AED->LKR not supported.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:38Z"
+        "fetched_at": "2026-12-16T03:39:26Z"
       },
       {
         "provider_id": "remitly",
@@ -2362,7 +2362,7 @@
         "note": "RuntimeError: Remitly scraper currently only handles AED->INR. AED->LKR would need a separate corridor page.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:38Z"
+        "fetched_at": "2026-12-16T03:39:26Z"
       },
       {
         "provider_id": "transfergo",
@@ -2370,17 +2370,17 @@
         "base": "AED",
         "quote": "LKR",
         "amount_base": 1000.0,
-        "rate": 90.79855,
+        "rate": 90.53732,
         "fee_base": null,
-        "received_quote": 90798.55,
-        "effective_rate": 90.79855,
+        "received_quote": 90537.31999999999,
+        "effective_rate": 90.53732,
         "delivery_estimate": "bank deposit, varies",
         "url": "https://www.transfergo.com/en-ae/send-money-from-united-arab-emirates/aed/india/inr",
         "status": "ok",
         "note": "Indicative rate from TransferGo public fx-rates API.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:38Z"
+        "fetched_at": "2026-12-16T03:39:26Z"
       },
       {
         "provider_id": "al_ansari",
@@ -2398,7 +2398,7 @@
         "note": "RuntimeError: Al Ansari: no internal currency code for LKR",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:38Z"
+        "fetched_at": "2026-12-16T03:39:26Z"
       },
       {
         "provider_id": "al_dahab",
@@ -2413,10 +2413,10 @@
         "delivery_estimate": null,
         "url": null,
         "status": "error",
-        "note": "ConnectError: [Errno 101] Network is unreachable",
+        "note": "RuntimeError: Al Dahab: AED/LKR not in marquee. Their ticker may not include this corridor today.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T08:00:08Z"
+        "fetched_at": "2026-12-16T03:39:28Z"
       },
       {
         "provider_id": "ahalia",
@@ -2424,17 +2424,17 @@
         "base": "AED",
         "quote": "LKR",
         "amount_base": 1000.0,
-        "rate": 90.54,
+        "rate": 90.6,
         "fee_base": null,
-        "received_quote": 90540.0,
-        "effective_rate": 90.54,
+        "received_quote": 90600.0,
+        "effective_rate": 90.6,
         "delivery_estimate": null,
         "url": "https://ahaliaexchange.com/",
         "status": "ok",
         "note": "Customer transfer rate from cc_data inline JS.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:38Z"
+        "fetched_at": "2026-12-16T03:39:26Z"
       },
       {
         "provider_id": "federal_exchange",
@@ -2448,11 +2448,11 @@
         "effective_rate": 90.58,
         "delivery_estimate": null,
         "url": "https://www.federalexchange.ae/",
-        "status": "stale",
-        "note": "Last good fetch: 2026-12-14T10:34:32Z; current error: RuntimeError: Federal Exchange: 'SRI LANKAN RUPEE' card not found on page. Their homepage structure may have changed.",
+        "status": "ok",
+        "note": "Daily rate from Federal Exchange homepage card.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-14T10:34:32Z"
+        "fetched_at": "2026-12-16T03:39:44Z"
       },
       {
         "provider_id": "gcc_exchange",
@@ -2470,7 +2470,7 @@
         "note": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://gccexchange.com/media/index.php/exchangerate/getexchangerate'\nFor more information check: https://developer.mozilla.org/en-US",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:40Z"
+        "fetched_at": "2026-12-16T03:39:27Z"
       },
       {
         "provider_id": "index_exchange",
@@ -2488,7 +2488,7 @@
         "note": "RuntimeError: Index Exchange scraper currently handles AED->INR only (homepage default); AED->LKR would need a different request shape.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:39Z"
+        "fetched_at": "2026-12-16T03:39:26Z"
       },
       {
         "provider_id": "orient_exchange",
@@ -2496,17 +2496,17 @@
         "base": "AED",
         "quote": "LKR",
         "amount_base": 1000.0,
-        "rate": 90.5961,
+        "rate": 90.6372,
         "fee_base": null,
-        "received_quote": 90596.1,
-        "effective_rate": 90.5961,
+        "received_quote": 90637.20000000001,
+        "effective_rate": 90.6372,
         "delivery_estimate": null,
         "url": "https://www.orientexchange.com/Orient/CurrencyRates",
         "status": "ok",
-        "note": "Transfer rate from Orient public rates endpoint. Provider timestamp: 15 Dec 2026 09.45 AM.",
+        "note": "Transfer rate from Orient public rates endpoint. Provider timestamp: 15 Dec 2026 02.34 PM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:40Z"
+        "fetched_at": "2026-12-16T03:39:27Z"
       },
       {
         "provider_id": "lari",
@@ -2524,7 +2524,7 @@
         "note": "Static homepage rate table.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:46Z"
+        "fetched_at": "2026-12-16T03:39:32Z"
       },
       {
         "provider_id": "sharaf",
@@ -2532,17 +2532,17 @@
         "base": "AED",
         "quote": "LKR",
         "amount_base": 1000.0,
-        "rate": 90.6,
+        "rate": 90.62,
         "fee_base": null,
-        "received_quote": 90600.0,
-        "effective_rate": 90.6,
+        "received_quote": 90620.0,
+        "effective_rate": 90.62,
         "delivery_estimate": null,
         "url": "https://www.sharafexchange.ae/",
         "status": "ok",
-        "note": "Transfer rate from Sharaf Exchange public rates endpoint. Provider timestamp: 2026-12-07 06:15 PM.",
+        "note": "Transfer rate from Sharaf Exchange public rates endpoint. Provider timestamp: 2026-12-15 07:37 PM.",
         "promo_rate": null,
         "promo_note": null,
-        "fetched_at": "2026-12-15T07:59:41Z"
+        "fetched_at": "2026-12-16T03:39:28Z"
       }
     ]
   },
@@ -2556,6 +2556,11 @@
       "status": "ok",
       "note": null,
       "history": [
+        {
+          "date": "2026-12-16",
+          "per_g_22k": 413.25,
+          "per_g_24k": 446.25
+        },
         {
           "date": "2026-12-15",
           "per_g_22k": 413.25,
@@ -2700,11 +2705,6 @@
           "date": "2026-11-17",
           "per_g_22k": 429.75,
           "per_g_24k": 464.25
-        },
-        {
-          "date": "2026-11-16",
-          "per_g_22k": 428.0,
-          "per_g_24k": 462.25
         }
       ]
     },
@@ -2771,16 +2771,12 @@
     },
     "uae_silver": {
       "currency": "AED",
-      "per_g": 5.07,
+      "per_g": 5.03,
       "source": "igold.ae (Dubai bullion, AED/gram)",
       "source_url": "https://charts.igold.ae/api/data?metal=xag&currency=aed&period=monthly&weight=gram",
       "status": "ok",
       "note": null,
       "history": [
-        {
-          "date": "2026-11-16",
-          "per_g": 5.55
-        },
         {
           "date": "2026-11-17",
           "per_g": 5.6
@@ -2895,7 +2891,11 @@
         },
         {
           "date": "2026-12-15",
-          "per_g": 5.06
+          "per_g": 5.03
+        },
+        {
+          "date": "2026-12-16",
+          "per_g": 5.01
         }
       ]
     },
@@ -2949,18 +2949,23 @@
         }
       ]
     },
-    "fetched_at": "2026-12-15T08:00:16Z",
+    "fetched_at": "2026-12-16T03:39:51Z",
     "secondary": {
       "INR": {
         "gold": {
           "currency": "INR",
-          "per_g_24k": 10984.58,
-          "per_g_22k": 10069.2,
+          "per_g_24k": 10899.18,
+          "per_g_22k": 9990.91,
           "source": "livepriceofgold.com",
           "source_url": "https://www.livepriceofgold.com/india-gold-price.html",
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g_22k": 9990.91,
+              "per_g_24k": 10899.18
+            },
             {
               "date": "2026-12-15",
               "per_g_22k": 10069.2,
@@ -3105,22 +3110,21 @@
               "date": "2026-11-17",
               "per_g_22k": 10630.95,
               "per_g_24k": 11580.55
-            },
-            {
-              "date": "2026-11-16",
-              "per_g_22k": 10709.88,
-              "per_g_24k": 11666.53
             }
           ]
         },
         "silver": {
           "currency": "INR",
-          "per_g": 127.0,
+          "per_g": 126.0,
           "source": "livepriceofgold.com",
           "source_url": "https://www.livepriceofgold.com/silver-price/india.html",
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g": 126.0
+            },
             {
               "date": "2026-12-15",
               "per_g": 127.0
@@ -3236,10 +3240,6 @@
             {
               "date": "2026-11-17",
               "per_g": 143.0
-            },
-            {
-              "date": "2026-11-16",
-              "per_g": 141.0
             }
           ]
         }
@@ -3247,13 +3247,18 @@
       "PKR": {
         "gold": {
           "currency": "PKR",
-          "per_g_24k": 33032.22,
-          "per_g_22k": 30279.53,
+          "per_g_24k": 32684.21,
+          "per_g_22k": 29960.53,
           "source": "livepriceofgold.com",
           "source_url": "https://www.livepriceofgold.com/pakistan-gold-price.html",
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g_22k": 29960.53,
+              "per_g_24k": 32684.21
+            },
             {
               "date": "2026-12-15",
               "per_g_22k": 30279.53,
@@ -3398,22 +3403,21 @@
               "date": "2026-11-17",
               "per_g_22k": 31445.0,
               "per_g_24k": 34253.81
-            },
-            {
-              "date": "2026-11-16",
-              "per_g_22k": 31505.17,
-              "per_g_24k": 34319.35
             }
           ]
         },
         "silver": {
           "currency": "PKR",
-          "per_g": 382.0,
+          "per_g": 378.0,
           "source": "livepriceofgold.com",
           "source_url": "https://www.livepriceofgold.com/silver-price/pakistan.html",
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g": 378.0
+            },
             {
               "date": "2026-12-15",
               "per_g": 382.0
@@ -3529,10 +3533,6 @@
             {
               "date": "2026-11-17",
               "per_g": 422.0
-            },
-            {
-              "date": "2026-11-16",
-              "per_g": 416.0
             }
           ]
         }
@@ -3540,13 +3540,18 @@
       "PHP": {
         "gold": {
           "currency": "PHP",
-          "per_g_24k": 7642.06,
-          "per_g_22k": 7005.22,
+          "per_g_24k": 7584.97,
+          "per_g_22k": 6952.89,
           "source": "livepriceofgold.com",
           "source_url": "https://www.livepriceofgold.com/philippines-gold-price.html",
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g_22k": 6952.89,
+              "per_g_24k": 7584.97
+            },
             {
               "date": "2026-12-15",
               "per_g_22k": 7005.22,
@@ -3691,11 +3696,6 @@
               "date": "2026-11-17",
               "per_g_22k": 7241.66,
               "per_g_24k": 7888.52
-            },
-            {
-              "date": "2026-11-16",
-              "per_g_22k": 7278.99,
-              "per_g_24k": 7929.18
             }
           ]
         },
@@ -3707,6 +3707,10 @@
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g": 88.0
+            },
             {
               "date": "2026-12-15",
               "per_g": 88.0
@@ -3822,10 +3826,6 @@
             {
               "date": "2026-11-17",
               "per_g": 97.0
-            },
-            {
-              "date": "2026-11-16",
-              "per_g": 96.0
             }
           ]
         }
@@ -3833,13 +3833,18 @@
       "BDT": {
         "gold": {
           "currency": "BDT",
-          "per_g_24k": 14909.83,
-          "per_g_22k": 13667.35,
+          "per_g_24k": 14809.37,
+          "per_g_22k": 13575.26,
           "source": "livepriceofgold.com",
           "source_url": "https://www.livepriceofgold.com/bangladesh-gold-price.html",
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g_22k": 13575.26,
+              "per_g_24k": 14809.37
+            },
             {
               "date": "2026-12-15",
               "per_g_22k": 13667.35,
@@ -3984,22 +3989,21 @@
               "date": "2026-11-17",
               "per_g_22k": 14204.01,
               "per_g_24k": 15472.78
-            },
-            {
-              "date": "2026-11-16",
-              "per_g_22k": 14192.29,
-              "per_g_24k": 15460.01
             }
           ]
         },
         "silver": {
           "currency": "BDT",
-          "per_g": 172.0,
+          "per_g": 171.0,
           "source": "livepriceofgold.com",
           "source_url": "https://www.livepriceofgold.com/silver-price/bangladesh.html",
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g": 171.0
+            },
             {
               "date": "2026-12-15",
               "per_g": 172.0
@@ -4115,10 +4119,6 @@
             {
               "date": "2026-11-17",
               "per_g": 191.0
-            },
-            {
-              "date": "2026-11-16",
-              "per_g": 187.0
             }
           ]
         }
@@ -4126,13 +4126,18 @@
       "EGP": {
         "gold": {
           "currency": "EGP",
-          "per_g_24k": 6473.19,
-          "per_g_22k": 5933.76,
+          "per_g_24k": 6426.46,
+          "per_g_22k": 5890.92,
           "source": "livepriceofgold.com",
           "source_url": "https://www.livepriceofgold.com/egypt-gold-price.html",
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g_22k": 5890.92,
+              "per_g_24k": 6426.46
+            },
             {
               "date": "2026-12-15",
               "per_g_22k": 5933.76,
@@ -4277,22 +4282,21 @@
               "date": "2026-11-17",
               "per_g_22k": 6109.2,
               "per_g_24k": 6654.91
-            },
-            {
-              "date": "2026-11-16",
-              "per_g_22k": 6119.21,
-              "per_g_24k": 6665.81
             }
           ]
         },
         "silver": {
           "currency": "EGP",
-          "per_g": 75.0,
+          "per_g": 74.0,
           "source": "livepriceofgold.com",
           "source_url": "https://www.livepriceofgold.com/silver-price/egypt.html",
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g": 74.0
+            },
             {
               "date": "2026-12-15",
               "per_g": 75.0
@@ -4408,10 +4412,6 @@
             {
               "date": "2026-11-17",
               "per_g": 82.0
-            },
-            {
-              "date": "2026-11-16",
-              "per_g": 81.0
             }
           ]
         }
@@ -4419,13 +4419,18 @@
       "USD": {
         "gold": {
           "currency": "USD",
-          "per_g_24k": 119.27,
-          "per_g_22k": 109.33,
+          "per_g_24k": 118.48,
+          "per_g_22k": 108.61,
           "source": "livepriceofgold.com",
           "source_url": "https://www.livepriceofgold.com/usa-gold-price.html",
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g_22k": 108.61,
+              "per_g_24k": 118.48
+            },
             {
               "date": "2026-12-15",
               "per_g_22k": 109.33,
@@ -4570,22 +4575,21 @@
               "date": "2026-11-17",
               "per_g_22k": 113.72,
               "per_g_24k": 123.88
-            },
-            {
-              "date": "2026-11-16",
-              "per_g_22k": 113.99,
-              "per_g_24k": 124.18
             }
           ]
         },
         "silver": {
           "currency": "USD",
-          "per_g": 1.38,
+          "per_g": 1.37,
           "source": "livepriceofgold.com",
           "source_url": "https://www.livepriceofgold.com/silver-price/usa.html",
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g": 1.37
+            },
             {
               "date": "2026-12-15",
               "per_g": 1.38
@@ -4701,10 +4705,6 @@
             {
               "date": "2026-11-17",
               "per_g": 1.53
-            },
-            {
-              "date": "2026-11-16",
-              "per_g": 1.51
             }
           ]
         }
@@ -4712,13 +4712,18 @@
       "EUR": {
         "gold": {
           "currency": "EUR",
-          "per_g_24k": 111.07,
-          "per_g_22k": 101.82,
+          "per_g_24k": 110.26,
+          "per_g_22k": 101.07,
           "source": "livepriceofgold.com",
           "source_url": "https://www.livepriceofgold.com/euro-gold-price.html",
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g_22k": 101.07,
+              "per_g_24k": 110.26
+            },
             {
               "date": "2026-12-15",
               "per_g_22k": 101.82,
@@ -4863,11 +4868,6 @@
               "date": "2026-11-17",
               "per_g_22k": 103.43,
               "per_g_24k": 112.67
-            },
-            {
-              "date": "2026-11-16",
-              "per_g_22k": 103.61,
-              "per_g_24k": 112.86
             }
           ]
         },
@@ -4879,6 +4879,10 @@
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g": 1.28
+            },
             {
               "date": "2026-12-15",
               "per_g": 1.28
@@ -4994,10 +4998,6 @@
             {
               "date": "2026-11-17",
               "per_g": 1.39
-            },
-            {
-              "date": "2026-11-16",
-              "per_g": 1.37
             }
           ]
         }
@@ -5005,13 +5005,18 @@
       "GBP": {
         "gold": {
           "currency": "GBP",
-          "per_g_24k": 92.94,
-          "per_g_22k": 85.19,
+          "per_g_24k": 92.38,
+          "per_g_22k": 84.68,
           "source": "livepriceofgold.com",
           "source_url": "https://www.livepriceofgold.com/uk-gold-price.html",
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g_22k": 84.68,
+              "per_g_24k": 92.38
+            },
             {
               "date": "2026-12-15",
               "per_g_22k": 85.19,
@@ -5156,22 +5161,21 @@
               "date": "2026-11-17",
               "per_g_22k": 86.11,
               "per_g_24k": 93.8
-            },
-            {
-              "date": "2026-11-16",
-              "per_g_22k": 86.47,
-              "per_g_24k": 94.2
             }
           ]
         },
         "silver": {
           "currency": "GBP",
-          "per_g": 1.08,
+          "per_g": 1.07,
           "source": "livepriceofgold.com",
           "source_url": "https://www.livepriceofgold.com/silver-price/uk.html",
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g": 1.07
+            },
             {
               "date": "2026-12-15",
               "per_g": 1.08
@@ -5287,10 +5291,6 @@
             {
               "date": "2026-11-17",
               "per_g": 1.16
-            },
-            {
-              "date": "2026-11-16",
-              "per_g": 1.14
             }
           ]
         }
@@ -5298,13 +5298,18 @@
       "NPR": {
         "gold": {
           "currency": "NPR",
-          "per_g_24k": 17595.52,
-          "per_g_22k": 16129.23,
+          "per_g_24k": 17380.36,
+          "per_g_22k": 15932.0,
           "source": "livepriceofgold.com",
           "source_url": "https://www.livepriceofgold.com/nepal-gold-price.html",
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g_22k": 15932.0,
+              "per_g_24k": 17380.36
+            },
             {
               "date": "2026-12-15",
               "per_g_22k": 16129.23,
@@ -5449,22 +5454,21 @@
               "date": "2026-11-17",
               "per_g_22k": 16999.44,
               "per_g_24k": 18517.91
-            },
-            {
-              "date": "2026-11-16",
-              "per_g_22k": 17116.22,
-              "per_g_24k": 18645.12
             }
           ]
         },
         "silver": {
           "currency": "NPR",
-          "per_g": 204.0,
+          "per_g": 201.0,
           "source": "livepriceofgold.com",
           "source_url": "https://www.livepriceofgold.com/silver-price/nepal.html",
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g": 201.0
+            },
             {
               "date": "2026-12-15",
               "per_g": 204.0
@@ -5580,10 +5584,6 @@
             {
               "date": "2026-11-17",
               "per_g": 228.0
-            },
-            {
-              "date": "2026-11-16",
-              "per_g": 226.0
             }
           ]
         }
@@ -5591,13 +5591,18 @@
       "LKR": {
         "gold": {
           "currency": "LKR",
-          "per_g_24k": 39728.96,
-          "per_g_22k": 36418.21,
+          "per_g_24k": 39447.24,
+          "per_g_22k": 36159.97,
           "source": "livepriceofgold.com",
           "source_url": "https://www.livepriceofgold.com/sri-lanka-gold-price.html",
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g_22k": 36159.97,
+              "per_g_24k": 39447.24
+            },
             {
               "date": "2026-12-15",
               "per_g_22k": 36418.21,
@@ -5742,22 +5747,21 @@
               "date": "2026-11-17",
               "per_g_22k": 37841.35,
               "per_g_24k": 41221.52
-            },
-            {
-              "date": "2026-11-16",
-              "per_g_22k": 37945.84,
-              "per_g_24k": 41335.34
             }
           ]
         },
         "silver": {
           "currency": "LKR",
-          "per_g": 459.0,
+          "per_g": 456.0,
           "source": "livepriceofgold.com",
           "source_url": "https://www.livepriceofgold.com/silver-price/sri-lanka.html",
           "status": "ok",
           "note": null,
           "history": [
+            {
+              "date": "2026-12-16",
+              "per_g": 456.0
+            },
             {
               "date": "2026-12-15",
               "per_g": 459.0
@@ -5873,10 +5877,6 @@
             {
               "date": "2026-11-17",
               "per_g": 508.0
-            },
-            {
-              "date": "2026-11-16",
-              "per_g": 501.0
             }
           ]
         }
